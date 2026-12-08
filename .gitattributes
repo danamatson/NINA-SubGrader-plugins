@@ -1,0 +1,3 @@
+* text=auto
+*.zip binary
+plugins/manifests text eol=lf

@@ -1,0 +1,41 @@
+[
+  {
+    "Name": "SubGrader",
+    "Identifier": "9D35EBE4-98F8-4DAE-AA1B-1157CEDD3A9A",
+    "Version": {
+      "Major": "0",
+      "Minor": "2",
+      "Patch": "0",
+      "Build": "0"
+    },
+    "Author": "SubGrader contributors",
+    "Homepage": "",
+    "Repository": "",
+    "License": "Not chosen yet",
+    "LicenseURL": "",
+    "ChangelogURL": "",
+    "Tags": [
+      "Image grading",
+      "Sub frames"
+    ],
+    "MinimumApplicationVersion": {
+      "Major": "3",
+      "Minor": "2",
+      "Patch": "0",
+      "Build": "9001"
+    },
+    "Descriptions": {
+      "ShortDescription": "Scores light frames as they are saved and sorts them into Accepted, Review and Rejected.",
+      "LongDescription": "Test build. Measures each saved light frame and grades it against the best frames of its group (same target, filter, camera and exposure settings). The \"SubGrader: grade and move\" sequencer instruction sorts frames into Accepted, Review and Rejected folders; with automatic moves off it only prepares the moves for review. Files are only moved, never changed or deleted, and every move can be undone in the review window.",
+      "FeaturedImageURL": "",
+      "ScreenshotURL": "",
+      "AltScreenshotURL": ""
+    },
+    "Installer": {
+      "URL": "https://raw.githubusercontent.com/danamatson/NINA-SubGrader-plugins/main/releases/SubGrader.NinaPlugin.0.2.0.0.zip",
+      "Type": "ARCHIVE",
+      "Checksum": "84A3F86612E166C1EBC6A54948D17D623DA486938EAC82CE72A44770C0517606",
+      "ChecksumType": "SHA256"
+    }
+  }
+]
