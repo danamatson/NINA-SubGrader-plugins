@@ -4,7 +4,7 @@
     "Identifier": "9D35EBE4-98F8-4DAE-AA1B-1157CEDD3A9A",
     "Version": {
       "Major": "0",
-      "Minor": "3",
+      "Minor": "4",
       "Patch": "0",
       "Build": "0"
     },
@@ -26,15 +26,15 @@
     },
     "Descriptions": {
       "ShortDescription": "Scores light frames as they are saved and sorts them into Accepted, Review and Rejected.",
-      "LongDescription": "Test build. Measures each saved light frame and grades it against the best frames of its group (same target, filter, camera and exposure settings). The \"SubGrader: grade and move\" sequencer instruction sorts frames into Accepted, Review and Rejected folders; with automatic moves off it only prepares the moves for review. Files are only moved, never changed or deleted, and every move can be undone in the review window. The review window can suggest a reference size for each group and learn from your overrides; both only suggest until you apply them.",
+      "LongDescription": "Test build. Measures each saved light frame and grades it against the best frames of its group (same target, filter, camera and exposure settings). The \"SubGrader: grade and move\" sequencer instruction sorts frames into Accepted, Review and Rejected folders; with automatic moves off it only prepares the moves for review. Files are only moved, never changed or deleted, and every move can be undone in the review window. The review window can suggest a reference size for each group, used only once you apply it, and lets you set the strictness of each metric.",
       "FeaturedImageURL": "",
       "ScreenshotURL": "",
       "AltScreenshotURL": ""
     },
     "Installer": {
-      "URL": "https://raw.githubusercontent.com/danamatson/NINA-SubGrader-plugins/main/releases/SubGrader.NinaPlugin.0.3.0.0.zip",
+      "URL": "https://raw.githubusercontent.com/danamatson/NINA-SubGrader-plugins/main/releases/SubGrader.NinaPlugin.0.4.0.0.zip",
       "Type": "ARCHIVE",
-      "Checksum": "6D13ED653C37C6EE65458C36867F285AE5050FBE4E6B2E0C0DEAADEBDC20F48C",
+      "Checksum": "238265E1D068879D0DBF292B324FF51418CCAC51A108C0444E1FEF21DD38FC7D",
       "ChecksumType": "SHA256"
     }
   }
