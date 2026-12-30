@@ -4,7 +4,7 @@
     "Identifier": "9D35EBE4-98F8-4DAE-AA1B-1157CEDD3A9A",
     "Version": {
       "Major": "0",
-      "Minor": "4",
+      "Minor": "5",
       "Patch": "0",
       "Build": "0"
     },
@@ -32,9 +32,9 @@
       "AltScreenshotURL": ""
     },
     "Installer": {
-      "URL": "https://raw.githubusercontent.com/danamatson/NINA-SubGrader-plugins/main/releases/SubGrader.NinaPlugin.0.4.0.0.zip",
+      "URL": "https://raw.githubusercontent.com/danamatson/NINA-SubGrader-plugins/main/releases/SubGrader.NinaPlugin.0.5.0.0.zip",
       "Type": "ARCHIVE",
-      "Checksum": "238265E1D068879D0DBF292B324FF51418CCAC51A108C0444E1FEF21DD38FC7D",
+      "Checksum": "05378B32F102CE147C0EE6C883CE4E05FACE26B9FB6E6D1718866064902A59CD",
       "ChecksumType": "SHA256"
     }
   }
